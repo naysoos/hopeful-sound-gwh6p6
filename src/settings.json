@@ -1,0 +1,45 @@
+{
+    "bot-account":{ 
+        "username": "xMarcinekx",
+        "password": "",
+        "type": "mojang"
+    },
+
+    "server":{
+        "ip": "asdrfaf.falix.app",
+        "port": 25565,
+        "version": "1.17.1"
+    },
+
+    "position":{
+        "enabled": false,
+        "x": 0,
+        "y": 0,
+        "z": 0
+    },
+
+    "utils":{
+        "auto-auth":{
+            "enabled": true,
+            "password": "12345678admin"
+        },
+
+        "anti-afk":{
+            "enabled": true,
+            "sneak": true
+        },
+
+        "chat-messages":{
+            "enabled": false,
+            "repeat": false,
+            "repeat-delay": 10,
+
+            "messages": [
+                "."
+            ]
+        },
+
+        "chat-log": true,
+        "auto-reconnect": true
+    }
+}
